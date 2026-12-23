@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy>=1.10
+scikit-learn
+statsmodels
+lightgbm
+catboost
+torch
+chronos-forecasting
+matplotlib
+requests
+python-dateutil
+tqdm
