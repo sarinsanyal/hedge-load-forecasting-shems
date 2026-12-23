@@ -42,7 +42,7 @@ The proposed method is listed as `ENS Hedge`.
 
 ## Contact
 
-Sarin Sanyal
-Department of Power Engineering 
+Sarin Sanyal\
+sarinsanyal2005@gmail.com\
+Department of Power Engineering\
 Jadavpur University
-sarinsanyal2005@gmail.com
